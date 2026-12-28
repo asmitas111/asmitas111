@@ -29,7 +29,6 @@
 export const asmita = {
   location: "Lucknow, India",
   experience: "4+ years",
-  previously: ["Senior Software Engineer @ Bajaj Finserv", "Software Engineer @ Cognizant"],
   focus: ["web performance", "MERN", "AWS", "scalable UI", "GenAI agents"],
   askMeAbout: ["Core Web Vitals", "Docker", "SSR migrations", "MCP", "accessibility"],
   learning: [ "AI", "LLMs" ]
